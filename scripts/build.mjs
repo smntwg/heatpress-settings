@@ -173,9 +173,10 @@ function signupBox() {
       <input id="signup-email" type="email" name="email" required autocomplete="email" placeholder="you@example.co.uk">
       <button type="submit">Email me the cheat sheet</button>
     </div>
+    <div class="signup-turnstile" hidden></div>
     <p class="signup-status" role="status" aria-live="polite"></p>
   </form>
-  <p class="fine">Only your email address is kept, to send the cheat sheet and occasional site updates. Reply “unsubscribe” to any email to be removed. See the <a href="/privacy/">privacy notice</a>.</p>
+  <p class="fine">We keep your email address so we can send the cheat sheet and occasional site updates. Reply “unsubscribe” to any email to be removed. See the <a href="/privacy/">privacy notice</a>.</p>
 </aside>`;
 }
 
@@ -579,7 +580,7 @@ const LASTMOD = {
   "/pyjamas/size-guide/": "2026-11-25",
   "/tools/temperature-converter/": "2026-10-22",
   "/about/": "2026-11-25",
-  "/privacy/": "2026-11-25"
+  "/privacy/": "2026-12-10"
 };
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

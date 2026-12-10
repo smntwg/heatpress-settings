@@ -686,6 +686,8 @@ table.compact { min-width: 0; }
 .signup-row button:hover, .signup-row button:focus-visible { background: var(--heat-deep); }
 .signup-row button[disabled] { opacity: 0.6; cursor: wait; }
 .signup .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.signup-turnstile { margin-top: 0.7rem; }
+.signup-turnstile[hidden] { display: none; }
 .signup-status { min-height: 1.2em; font-weight: 600; }
 .signup .fine { font-size: 0.85rem; color: var(--muted); }
 .signup .fine a { color: var(--heat-deep); }
