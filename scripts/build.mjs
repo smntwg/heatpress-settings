@@ -567,11 +567,12 @@ write("404.html", notFound());
 
 // Last real content change per page (default 2026-10-09, the launch build).
 const LASTMOD = {
+  "/fabrics/cotton/": "2026-12-30",
   "/": "2026-11-04",
   "/methods/sublimation-mugs/": "2026-11-04",
   "/methods/sublimation-polyester/": "2026-11-25",
-  "/methods/flock-htv/": "2026-11-04",
-  "/methods/glitter-htv/": "2026-11-04",
+  "/methods/flock-htv/": "2026-12-30",
+  "/methods/glitter-htv/": "2026-12-30",
   "/fabrics/polyester/": "2026-11-25",
   "/fabrics/childrens-clothing/": "2026-11-25",
   "/fabrics/tote-bags/": "2026-11-25",
