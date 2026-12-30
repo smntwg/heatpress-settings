@@ -94,7 +94,7 @@
     peel: "Warm",
     detail: "Siser North America: medium pressure, 15–20 seconds, peel warm and wait at least 15 seconds off the press. The EU glitter page prints 15 seconds and a hot or cold peel. A compiled Siser instruction sheet says 10–15 seconds and a warm peel. Use the sheet in the box. Listed for cotton, poly-cotton, polyester and leather.",
     sourceLabel: "Siser Glitter",
-    sourceUrl: "https://www.siserna.com/glitter/"
+    sourceUrl: "https://siserstore.com/pages/glitter"
   };
 
   var glitterGf = {
@@ -120,7 +120,7 @@
     peel: "Warm",
     detail: "North America: peel warm, at least 10 seconds off the press. Siser's own pages disagree about layering this film on itself, so follow the sheet in the box and test. For a cooler press, Siser's heat-sensitive fabric article says you can try 25–30 seconds and not go below 140°C.",
     sourceLabel: "Siser StripFlock Pro",
-    sourceUrl: "https://www.siserna.com/stripflock-pro/"
+    sourceUrl: "https://siserstore.com/pages/stripflock-pro"
   };
 
   var flockGf = {
