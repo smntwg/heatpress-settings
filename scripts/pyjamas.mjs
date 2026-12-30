@@ -91,7 +91,7 @@ const htvPage = {
     { label: "Siser HI-5", url: "https://www.siser.com/cad-cut/hi-5/", note: "150°C for 5 seconds when the textile is heavier than 150 g/m²" },
     { label: "Siser EasyWeed Stretch", url: "https://www.siserna.com/easyweed-stretch/", note: "160°C, firm, 20 seconds" },
     { label: "Siser HTV application instructions (PDF)", url: "https://uscutter.com/content/PDFs/Siser-heat-transfer-vinyl-instructions-2024.pdf", note: "EcoStretch at 120°C" },
-    { label: "Siser Glitter", url: "https://www.siserna.com/glitter/", note: "160°C, warm peel on the North America page" },
+    { label: "Siser Glitter", url: "https://siserstore.com/pages/glitter", note: "160°C, warm peel on the North America page" },
     { label: "Siser, heat-sensitive textiles", url: "https://www.siser.com/news/how-to-prevent-discoloring-and-scorching-heat-sensitive-textiles/", note: "cover sheet" }
   ],
   related: [
