@@ -6,11 +6,12 @@ const likedBlanks = blankMention("For a kids’ set, ", "plain 100% cotton pyjam
 export const fabricPages = [
   {
     path: "/fabrics/cotton/",
-    title: "Heat press settings for 100% cotton",
-    description: "What works on 100% cotton: everyday HTV around 140–150°C, DTF from about 140–160°C, and why sublimation will not print.",
+    title: "Heat press temperature and time for 100% cotton (°C)",
+    description: "Heat press settings for 100% cotton: Siser EasyWeed at 150°C for 10–15 seconds, plus flock, glitter and DTF times, pressure and peel instructions.",
+    modified: "2026-12-30",
     kicker: "Fabric",
-    h1: "100% cotton",
-    lede: "Cotton is the friendly fabric for cut vinyl and for DTF. It does not take sublimation dye, however light the shirt is.",
+    h1: "Heat press settings for 100% cotton",
+    lede: "There is no single heat press temperature for 100% cotton: use the setting for the transfer. Siser EasyWeed is 150°C (305°F) for 10–15 seconds at medium pressure. Flock, glitter and DTF are listed below. Cotton does not take sublimation dye, however light the shirt is.",
     crumbs: [
       { href: "/", label: "Home" },
       { href: "/fabrics/cotton/", label: "100% cotton" }
@@ -20,7 +21,10 @@ export const fabricPages = [
       { label: "Siser EasyWeed", url: "https://siserstore.com/pages/easyweed", note: "lists 100% cotton at 150°C" },
       { label: "Garment Films application guidelines (PDF)", url: "https://www.garmentfilms.co.uk/downloads/645cf2144e810192Application_Guidelines_new.pdf", note: "cotton is on the suitable-fabric list" },
       { label: "Xpres, how to sublimate T-shirts", url: "https://www.xpres.co.uk/how-to-sublimate-t-shirts", note: "sublimation will not work on cotton" },
-      { label: "Xpres, how to DTF", url: "https://www.xpres.co.uk/direct-to-film-how-to-guide", note: "DTF on cotton" }
+      { label: "Xpres, how to DTF", url: "https://www.xpres.co.uk/direct-to-film-how-to-guide", note: "DTF on cotton" },
+      {"label":"Siser Flock, North America","url":"https://siserstore.com/pages/flock","note":"100% cotton, 150°C / 305°F, medium, 10–15 seconds, warm peel"},
+      {"label":"Siser Glitter, North America","url":"https://siserstore.com/pages/glitter","note":"100% cotton, 160°C / 320°F, medium, 15–20 seconds, warm peel"},
+      {"label":"Xpres DTF information sheet (PDF)","url":"https://www.xpres.co.uk/globalassets/xpres/downloads/xp2763/dtf-information-sheet.pdf","note":"160°C for 15 seconds, light to medium, cold peel, second press"},
     ],
     related: [
       { href: "/methods/standard-htv/", label: "Standard HTV settings" },
@@ -32,12 +36,31 @@ export const fabricPages = [
       { href: "/fabrics/hoodies/", label: "Hoodies and sweatshirts" }
     ],
     faqs: [
+      {"q":"How long do you heat press HTV on cotton?","a":"It depends on the vinyl. Siser EasyWeed is 10–15 seconds at 150°C, while Garment Films One Flex’s standard setting is 8 seconds at 140°C. Siser’s North America Glitter page says 15–20 seconds at 160°C. The pre-press and the wait before peeling are separate from this application time."},
+      {"q":"Can I use a household iron for HTV on cotton?","a":"Siser publish home-iron instructions for EasyWeed: set the iron between Cotton and Linen, cover the design, and use a flat, hard surface (an ironing board is not recommended). Press each section for 10–15 seconds with medium to firm pressure without sliding the iron, then peel hot or cold."},
       { q: "Can I sublimate a white cotton shirt?", a: "No. Xpres state that sublimation only works on light-coloured polyester or polymer-coated items, and will not work on cotton. White cotton stays blank because the dye has nothing polyester to bond with." },
       { q: "Is cotton hotter than polyester for HTV?", a: "Not on the Siser EasyWeed sheet. Cotton, poly-cotton and polyester share 150°C for 10–15 seconds. Polyester is more likely to shine or bleed dye at that heat, which is a different problem." }
     ],
     body: `
+<h2>Heat press settings for cotton by transfer</h2>
+<div class="table-wrap">
+<table>
+  <caption>Published starting points for transfers on 100% cotton</caption>
+  <thead><tr><th>Transfer</th><th>Temperature</th><th>Time</th><th>Pressure</th><th>Peel</th></tr></thead>
+  <tbody>
+    <tr><td><a href="/methods/standard-htv/">Siser EasyWeed</a></td><td>150°C (305°F)</td><td>10–15 seconds</td><td>Medium</td><td>Hot or cold</td></tr>
+    <tr><td>Garment Films One Flex, standard</td><td>140°C (284°F)</td><td>8 seconds</td><td>Not listed on the chart</td><td>Hot, warm or cool</td></tr>
+    <tr><td><a href="/methods/flock-htv/">Siser Flock</a></td><td>150°C (305°F)</td><td>10–15 seconds</td><td>Medium</td><td>Warm</td></tr>
+    <tr><td><a href="/methods/glitter-htv/">Siser Glitter, North America</a></td><td>160°C (320°F)</td><td>15–20 seconds</td><td>Medium</td><td>Warm, at least 15 seconds off the press</td></tr>
+    <tr><td><a href="/methods/dtf/">Xpres DTF</a></td><td>160°C (320°F)</td><td>15 seconds, then a second 15-second press after peeling</td><td>Light to medium on first press</td><td>Cold</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Use the temperature, time and pressure from the same row. The DTF row is from Xpres’s general DTF sheet; bought-in transfers may come with different instructions. For a cotton T-shirt, check the care label and test on a scrap before pressing the finished garment.</p>
 <p>For names, numbers and one-colour designs, start with <a href="/methods/standard-htv/">standard HTV</a>. Siser EasyWeed, which lists 100% cotton, is 150°C (305°F) for 10–15 seconds, medium pressure, hot or cold peel. Garment Films One Flex, whose chart includes cotton, uses 140°C for 8 seconds as the standard recommendation. Glitter, flock and the speciality films have their own pages.</p>
 <p>For a photograph or a full-colour design, use <a href="/methods/dtf/">DTF</a>. Xpres describe it for cotton as well as polyester and blends. Their product sheet presses at 160°C for 15 seconds, light to medium, cold peel, then a second 15-second press. Their general guide says 150–160°C for 10–15 seconds and mentions raising the temperature slightly for heavier cotton, without a new number. Garment Films’ FAQ lists a basic DTF range of 140–150°C for 8–10 seconds.</p>
+<h2>Preparing, lifting and washing cotton</h2>
+<p>Siser’s EasyWeed instructions say to cover the garment and preheat it for 2–3 seconds before applying the design.</p>
 <p>Pre-press cotton. It holds moisture, and a damp patch is a common reason vinyl lifts after a wash that looked fine in the press. Siser’s lift fix, if you do need one, is to cover the design and press again for 5–10 seconds. Wait 24 hours before the first wash, turn the shirt inside out, and skip fabric conditioner. Both Siser and Garment Films say that.</p>
 ${likedBlanks}
 <p>Kids’ cotton vests and pyjamas are still cotton, with extra care around prints, poppers and nightwear rules. That sits on the <a href="/fabrics/childrens-clothing/">children’s clothing</a> page. For blank pyjama sets, see <a href="/pyjamas/htv/">HTV on the white chest</a>, <a href="/pyjamas/embroidery/">embroidery</a> and <a href="/pyjamas/sublimation/">why these cotton sets will not sublimate</a>. Thick cotton canvas is on the <a href="/fabrics/tote-bags/">tote bag</a> page.</p>

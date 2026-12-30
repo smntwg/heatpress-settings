@@ -61,11 +61,12 @@ export const methodPages = [
   },
   {
     path: "/methods/glitter-htv/",
-    title: "Glitter HTV heat press settings in Celsius",
-    description: "Glitter heat transfer vinyl settings from Siser and Garment Films: about 160–170°C, medium pressure, and a peel that is often warm rather than hot.",
+    title: "Glitter HTV heat press settings: Siser and Garment Films (°C)",
+    description: "Siser Glitter presses at 160°C (320°F), Garment Films Premium Glitter at 160–170°C. Compare times, pressure and peel, plus Siser Sparkle and Twinkle.",
+    modified: "2026-12-30",
     kicker: "Method",
-    h1: "Glitter HTV settings",
-    lede: "Glitter film is thicker than everyday PU and the charts sit hotter, usually at 160°C and sometimes up to 170°C. Peel too soon and the sparkle lifts in patches.",
+    h1: "Glitter HTV heat press settings",
+    lede: "Siser Glitter presses at 160°C (320°F) with medium pressure: 15–20 seconds on Siser’s North America product page, or 15 seconds on its EU page. Glitter film is thicker than everyday PU, and when to peel depends on which sheet you follow.",
     crumbs: [
       { href: "/", label: "Home" },
       { href: "/methods/glitter-htv/", label: "Glitter HTV" }
@@ -74,7 +75,9 @@ export const methodPages = [
     sources: [
       { label: "Siser Glitter", url: "https://www.siserna.com/glitter/", note: "160°C / 320°F, medium, 15–20 seconds, warm peel" },
       { label: "Siser EU Glitter page", url: "https://www.siser.com/cad-cut/glitter/", note: "15 seconds, medium, hot or cold peel" },
-      { label: "Garment Films application guidelines (PDF)", url: "https://www.garmentfilms.co.uk/downloads/645cf2144e810192Application_Guidelines_new.pdf", note: "Premium Glitter, 160–170°C for 15 seconds" }
+      { label: "Garment Films application guidelines (PDF)", url: "https://www.garmentfilms.co.uk/downloads/645cf2144e810192Application_Guidelines_new.pdf", note: "Premium Glitter, 160–170°C for 15 seconds" },
+      {"label":"Siser HTV application instructions (PDF)","url":"https://cdn.leonardodesignstudio.com/siserstore/HTV_ApplicationInstructions.pdf","note":"compiled sheet dated 17 September 2025: Glitter, Sparkle and Twinkle"},
+      {"label":"Siser Sparkle, North America","url":"https://siserstore.com/pages/sparkle","note":"150°C / 305°F, medium, 10–15 seconds, hot or cold peel"},
     ],
     related: [
       { href: "/methods/standard-htv/", label: "Standard HTV" },
@@ -91,6 +94,8 @@ export const methodPages = [
       { name: "Leave it a day", text: "Siser and Garment Films both say to wait 24 hours before the first wash. Wash inside out and do not use fabric conditioner." }
     ],
     faqs: [
+      {"q":"What temperature and time for Siser Glitter HTV?","a":"Siser’s North America product page says 160°C (320°F) for 15–20 seconds at medium pressure, with a warm peel after at least 15 seconds off the press. Siser EU says 160°C for 15 seconds, medium pressure, hot or cold peel."},
+      {"q":"Can I put glitter HTV on with a household iron?","a":"Siser North America give home-iron instructions for Glitter: set the iron between Cotton and Linen, cover the design, and use a flat, hard surface rather than an ironing board. Press each section for 15–20 seconds with medium to firm pressure, without sliding the iron, then peel warm."},
       { q: "Why do Siser’s own glitter times differ?", a: "The North America product page says 15–20 seconds and a warm peel. The EU product page says 15 seconds and a hot or cold peel. A compiled instruction sheet says 10–15 seconds and a warm peel. Same brand, different sheets. Use the one packed with the roll you bought." },
       { q: "Can I put glitter on nylon?", a: "Not from these charts. Siser list cotton, poly-cotton, polyester and leather. Garment Films say the films on their chart are not suitable for nylon. See the nylon page before you experiment." },
       { q: "Can glitter go on children’s polyester?", a: "These charts do not publish a children’s temperature. 160°C is hot enough to shine or scorch some polyester. Test an inside seam with a cover sheet, or choose a lower-temperature film from the children’s clothing page." }
@@ -107,19 +112,38 @@ export const methodPages = [
   </tbody>
 </table>
 </div>
-<p>The EU Siser page also says glitter is layerable only as a top layer. If you are stacking colours, put glitter last and press it to its own instructions, not to the <a href="/methods/standard-htv/">everyday PU</a> time underneath.</p>
+<h2>Siser Sparkle and Twinkle have different settings</h2>
+<p>Do not use the Glitter row for every shiny Siser film. Sparkle and Twinkle are separate products with lower published temperatures.</p>
+<div class="table-wrap">
+<table>
+  <caption>Other Siser sparkle films</caption>
+  <thead><tr><th>Film</th><th>Temperature</th><th>Time</th><th>Pressure</th><th>Peel</th></tr></thead>
+  <tbody>
+    <tr><td>Siser Sparkle, North America product page</td><td>150°C (305°F)</td><td>10–15 seconds</td><td>Medium</td><td>Hot or cold</td></tr>
+    <tr><td>Siser Sparkle, compiled instruction sheet</td><td>150°C (305°F)</td><td>15–20 seconds</td><td>Medium to firm</td><td>Hot or cold</td></tr>
+    <tr><td>Siser Twinkle, compiled instruction sheet</td><td>150°C (305°F)</td><td>15 seconds</td><td>Medium to firm</td><td>Warm</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Siser describe Sparkle as soft to the touch and suitable for layering. As with Glitter, follow the instructions supplied with your roll if they differ from the other sheet.</p>
+<h2>Layering glitter with other vinyl</h2>
+<p>Siser’s North America Glitter page says it is not recommended to layer Glitter on itself or on other materials. The EU page says Glitter can be layered only as a top layer. If your sheet allows a top layer, put glitter last and press it to its own instructions, not to the <a href="/methods/standard-htv/">everyday PU</a> time underneath.</p>
 <p>Glitter is thicker than everyday PU, so it suits a short name or an initial better than a long line. That is the usual festive job, such as a name on the white chest of <a href="/pyjamas/christmas/">Christmas pyjamas</a>.</p>
+<h2>Peeling and washing glitter</h2>
+<p>For Siser Glitter bought with the North America instructions, wait at least 15 seconds off the press, then peel warm. Siser’s EU page allows a hot or cold peel. Garment Films Premium Glitter can be peeled hot, warm or cool. If part of the design lifts after application, Siser’s North America Glitter instructions say to replace the cover sheet and press again for 5–10 seconds; see <a href="/troubleshooting/vinyl-peeling/">vinyl peeling</a> if it keeps lifting.</p>
+<p>Wait 24 hours before washing. Garment Films list Premium Glitter for a 40°C standard wash, and Siser EU gives 40°C as the maximum for its Glitter. Siser North America say machine wash warm or cold with mild detergent. Follow the garment’s care label and skip fabric conditioner. For a textured finish instead, compare <a href="/methods/flock-htv/">flocked HTV</a>.</p>
 <p>Garment Films’ Fahrenheit figures above are the usual conversion. They publish the chart in Celsius. Their Premium Glitter line is not the same product as printable glitter further down that PDF, which is listed at 160°C for 10–15 seconds with a warm peel. Read the row that matches the name on the roll.</p>
 <p>On <a href="/fabrics/cotton/">cotton</a> this heat is normal. On <a href="/fabrics/polyester/">polyester</a> it is the top end of what many shirts will accept without a shiny box around the design. Cover the garment. If you see scorch marks, stop and read the <a href="/troubleshooting/scorch-marks/">scorch guide</a> rather than pressing again hotter. Cotton pyjamas can use this cotton row. Placement on the white chest is on the <a href="/pyjamas/htv/">pyjama HTV page</a>.</p>
 `
   },
   {
     path: "/methods/flock-htv/",
-    title: "Flocked HTV heat press settings: Siser StripFlock (°C)",
-    description: "Flocked HTV heat press settings in Celsius: Siser StripFlock Pro at 155°C for 15 seconds, medium pressure, warm peel; Garment Films flock at 150°C for 10 seconds, cool peel.",
+    title: "Flocked HTV settings: Siser Flock and StripFlock Pro (°C)",
+    description: "Siser StripFlock Pro: 155°C for 15 seconds. The newer Siser Flock: 150°C for 10–15 seconds. Pressure, warm peel, layering and Garment Films settings.",
+    modified: "2026-12-30",
     kicker: "Method",
     h1: "Flocked HTV heat press settings",
-    lede: "Flock is the velvety film. On these charts the carrier comes off warm or cool. Peel it hot and the pile can lift or look bald in patches.",
+    lede: "Flock is the velvety film. Siser StripFlock Pro presses at 155°C (310°F) for 15 seconds; the newer Siser Flock presses at 150°C (305°F) for 10–15 seconds. Both use medium pressure and a warm peel. Check which film you have before setting the press.",
     crumbs: [
       { href: "/", label: "Home" },
       { href: "/methods/flock-htv/", label: "Flock HTV" }
@@ -129,12 +153,16 @@ export const methodPages = [
       { label: "Siser StripFlock Pro, North America", url: "https://www.siserna.com/stripflock-pro/", note: "155°C / 310°F, medium, 15 seconds, warm peel" },
       { label: "Siser StripFlock Pro, EU", url: "https://www.siser.com/cad-cut/stripflock-pro/", note: "155°C (311°F), medium, warm peel" },
       { label: "Siser, heat-sensitive textiles", url: "https://www.siser.com/news/how-to-prevent-discoloring-and-scorching-heat-sensitive-textiles/", note: "cooler, longer StripFlock alternative" },
-      { label: "Garment Films application guidelines (PDF)", url: "https://www.garmentfilms.co.uk/downloads/645cf2144e810192Application_Guidelines_new.pdf", note: "Flock, 150°C for 10 seconds, cool peel" }
+      { label: "Garment Films application guidelines (PDF)", url: "https://www.garmentfilms.co.uk/downloads/645cf2144e810192Application_Guidelines_new.pdf", note: "Flock, 150°C for 10 seconds, cool peel" },
+      {"label":"Siser Flock, North America","url":"https://siserstore.com/pages/flock","note":"150°C / 305°F, medium, 10–15 seconds, warm peel; gradual replacement for StripFlock Pro"},
+      {"label":"Siser StripFlock Pro EU data sheet (PDF)","url":"https://www.siser.com/downloads/data-sheet/en/STRIPFLOCK-PRO-EN.pdf","note":"155°C / 311°F, 15 seconds, layering, ironing and storage"},
     ],
     related: [
       { href: "/troubleshooting/vinyl-peeling/", label: "Peeling and lifting" },
       { href: "/troubleshooting/scorch-marks/", label: "Scorch on polyester" },
       { href: "/methods/standard-htv/", label: "Standard HTV" },
+      { href: "/fabrics/cotton/", label: "100% cotton" },
+      { href: "/methods/glitter-htv/", label: "Glitter HTV" },
       { href: "/fabrics/nylon/", label: "Nylon" }
     ],
     steps: [
@@ -145,7 +173,9 @@ export const methodPages = [
       { name: "Wash later", text: "Wait 24 hours. Wash inside out, no bleach and no fabric conditioner. Siser say warm or cold with mild detergent for StripFlock Pro." }
     ],
     faqs: [
-      { q: "Can I layer StripFlock on itself?", a: "Siser’s pages disagree. The EU data sheet says StripFlock Pro cannot be layered on itself. The North America shop page talks about layering it. Follow the sheet in the box and test before a batch." },
+      {"q":"Is Siser Flock the same as StripFlock Pro?","a":"No. Siser North America describe Flock as a newer, lighter film that will gradually replace StripFlock Pro. Flock is 150°C for 10–15 seconds; StripFlock Pro is 155°C for 15 seconds on the product pages."},
+      {"q":"Can I press StripFlock Pro onto already sublimated polyester?","a":"Siser’s EU instructions say StripFlock Pro is not for dye-sublimated fabrics. The EU data sheet also excludes treated textiles, so choose another transfer and test it on that garment."},
+      { q: "Can I layer StripFlock on itself?", a: "Siser’s pages disagree. The EU data sheet says StripFlock Pro cannot be layered on itself. The North America page describes using it as a base under other materials, or layering more StripFlock on it. Follow the sheet in the box and test before a batch." },
       { q: "What if 155°C scorches the polyester?", a: "Siser’s heat-sensitive fabric article uses StripFlock Pro as the example: try 25–30 seconds and do not go below 140°C. That alternative is for this film, not a universal flock rule." },
       { q: "Is flock suitable for nylon?", a: "Not on these charts. Garment Films say their films are not suitable for nylon or coated fabrics. Siser’s StripFlock pages list cotton, polyester and blends, not nylon." }
     ],
@@ -157,12 +187,30 @@ export const methodPages = [
   <tbody>
     <tr><td>Siser StripFlock Pro</td><td>155°C (310–311°F)</td><td>15 seconds</td><td>Medium</td><td>Warm</td></tr>
     <tr><td>StripFlock Pro, cooler trial</td><td>Not below 140°C (284°F)</td><td>25–30 seconds</td><td>As the article’s heat-sensitive method</td><td>Still a warm peel unless the sheet says otherwise</td></tr>
+    <tr><td>Siser Flock (newer film)</td><td>150°C (305°F)</td><td>10–15 seconds</td><td>Medium</td><td>Warm</td></tr>
     <tr><td>Garment Films Flock</td><td>150°C (302°F)</td><td>10 seconds</td><td>Not listed on the chart</td><td>Cool</td></tr>
   </tbody>
 </table>
 </div>
 <p>Siser’s EU page prints 155°C (311°F). The North America page prints 310°F / 155°C. That is rounding, not two different temperatures. Medium pressure on the EU page is given as about 2.5–3.5 bar on one data sheet and about 3–4 bar on the product page, so “medium” still needs a feel for your press.</p>
+<h2>Siser Flock or StripFlock Pro?</h2>
+<p>Siser North America say Flock will gradually replace StripFlock Pro as StripFlock Pro stock runs out. They are different films, so use the row for the name on your roll. Flock feels lighter than StripFlock Pro. All StripFlock Pro colours have a colour-matched backing, whereas some Flock colours, including Camel, Maize and Gold, have a white backing. Siser suggest labelling carrier sheets and storing the two films separately.</p>
+<p>For StripFlock Pro, Siser North America say to wait at least 10 seconds off the press before peeling warm. For the newer Siser Flock, their printable instructions say to wait 10–15 seconds after heat application and peel warm.</p>
+<p>For multi-colour designs in Siser Flock, the maker recommends the knockout method: each colour sits directly on the garment rather than on top of another transfer. Siser do not recommend sublimating on this newer Flock, because colours can look muted and fade after washing.</p>
 <p>If the flock lifts at the edges, the usual causes are on the <a href="/troubleshooting/vinyl-peeling/">peeling page</a>: too little time, the wrong peel, or a shirt that was still damp. Pressing flock a second time harder can crush the pile, so test that on a scrap rather than leaning on the platen.</p>
+<h2>Washing and storing flock</h2>
+<div class="table-wrap">
+<table>
+  <caption>Care instructions from each manufacturer</caption>
+  <thead><tr><th>Film</th><th>Washing</th><th>Drying</th></tr></thead>
+  <tbody>
+    <tr><td>Siser StripFlock Pro</td><td>North America: machine wash cold with mild detergent. EU: maximum 60°C.</td><td>North America: normal dryer setting</td></tr>
+    <tr><td>Siser Flock</td><td>Machine wash warm or cold with mild detergent</td><td>Low dryer setting</td></tr>
+    <tr><td>Garment Films Flock</td><td>60°C standard wash, inside out</td><td>Tumble dry on a low setting</td></tr>
+  </tbody>
+</table>
+</div>
+<p>Wait 24 hours before the first wash and respect the garment’s care label. Siser’s EU data sheet for StripFlock Pro allows ironing inside out, and gives unused film a shelf life of up to 2 years when stored vertically between 18°C and 26°C, away from sunlight.</p>
 <p><a href="/fabrics/cotton/">Cotton</a> and <a href="/fabrics/poly-cotton/">poly-cotton</a> are the fabrics these charts name. Polyester is listed too, with the scorch risk that comes with 150°C-plus. The cooler StripFlock trial is the published way to back off, and it still stays at or above 140°C.</p>
 `
   },
