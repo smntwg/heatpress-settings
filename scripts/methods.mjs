@@ -73,7 +73,7 @@ export const methodPages = [
     ],
     schema: "howto",
     sources: [
-      { label: "Siser Glitter", url: "https://www.siserna.com/glitter/", note: "160°C / 320°F, medium, 15–20 seconds, warm peel" },
+      { label: "Siser Glitter", url: "https://siserstore.com/pages/glitter", note: "160°C / 320°F, medium, 15–20 seconds, warm peel" },
       { label: "Siser EU Glitter page", url: "https://www.siser.com/cad-cut/glitter/", note: "15 seconds, medium, hot or cold peel" },
       { label: "Garment Films application guidelines (PDF)", url: "https://www.garmentfilms.co.uk/downloads/645cf2144e810192Application_Guidelines_new.pdf", note: "Premium Glitter, 160–170°C for 15 seconds" },
       {"label":"Siser HTV application instructions (PDF)","url":"https://cdn.leonardodesignstudio.com/siserstore/HTV_ApplicationInstructions.pdf","note":"compiled sheet dated 17 September 2025: Glitter, Sparkle and Twinkle"},
@@ -125,6 +125,7 @@ export const methodPages = [
   </tbody>
 </table>
 </div>
+<p><a href="https://siserstore.com/pages/sparkle">Siser North America</a> list Siser Sparkle as a discontinued material.</p>
 <p>Siser describe Sparkle as soft to the touch and suitable for layering. As with Glitter, follow the instructions supplied with your roll if they differ from the other sheet.</p>
 <h2>Layering glitter with other vinyl</h2>
 <p>Siser’s North America Glitter page says it is not recommended to layer Glitter on itself or on other materials. The EU page says Glitter can be layered only as a top layer. If your sheet allows a top layer, put glitter last and press it to its own instructions, not to the <a href="/methods/standard-htv/">everyday PU</a> time underneath.</p>
@@ -150,7 +151,7 @@ export const methodPages = [
     ],
     schema: "howto",
     sources: [
-      { label: "Siser StripFlock Pro, North America", url: "https://www.siserna.com/stripflock-pro/", note: "155°C / 310°F, medium, 15 seconds, warm peel" },
+      { label: "Siser StripFlock Pro, North America", url: "https://siserstore.com/pages/stripflock-pro", note: "155°C / 310°F, medium, 15 seconds, warm peel" },
       { label: "Siser StripFlock Pro, EU", url: "https://www.siser.com/cad-cut/stripflock-pro/", note: "155°C (311°F), medium, warm peel" },
       { label: "Siser, heat-sensitive textiles", url: "https://www.siser.com/news/how-to-prevent-discoloring-and-scorching-heat-sensitive-textiles/", note: "cooler, longer StripFlock alternative" },
       { label: "Garment Films application guidelines (PDF)", url: "https://www.garmentfilms.co.uk/downloads/645cf2144e810192Application_Guidelines_new.pdf", note: "Flock, 150°C for 10 seconds, cool peel" },
@@ -170,7 +171,7 @@ export const methodPages = [
       { name: "Pre-press", text: "Siser say 2–3 seconds. A damp shirt is a common reason flock does not hold." },
       { name: "Press the row on your packet", text: "StripFlock Pro is 155°C for 15 seconds at medium pressure. Garment Films flock is 150°C for 10 seconds." },
       { name: "Peel warm or cool", text: "Siser North America: warm, at least 10 seconds off the press. Garment Films: cool. Do not treat flock as a hot-peel everyday vinyl." },
-      { name: "Wash later", text: "Wait 24 hours. Wash inside out, no bleach and no fabric conditioner. Siser say warm or cold with mild detergent for StripFlock Pro." }
+      { name: "Wash later", text: "Wait 24 hours. Wash inside out, no bleach and no fabric conditioner. Siser North America say machine wash cold with mild detergent for StripFlock Pro." }
     ],
     faqs: [
       {"q":"Is Siser Flock the same as StripFlock Pro?","a":"No. Siser North America describe Flock as a newer, lighter film that will gradually replace StripFlock Pro. Flock is 150°C for 10–15 seconds; StripFlock Pro is 155°C for 15 seconds on the product pages."},
