@@ -324,8 +324,8 @@ export const restPages = [
     description: "UK GDPR privacy notice for heatpress-settings.co.uk: what the site collects, cookies, advertising and the example Amazon pyjama link.",
     kicker: "Privacy",
     h1: "Privacy policy",
-    lede: "This notice explains what heatpress-settings.co.uk does with personal information. It was updated on 25 November 2026.",
-    modified: "2026-11-25",
+    lede: "This notice explains what heatpress-settings.co.uk does with personal information. It was updated on 10 December 2026.",
+    modified: "2026-12-10",
     crumbs: [
       { href: "/", label: "Home" },
       { href: "/privacy/", label: "Privacy" }
@@ -341,17 +341,19 @@ export const restPages = [
 <h2>What we collect</h2>
 <p>If you email that address, we receive whatever you put in the message: your email address, your name if you include it, and the details of your question. We use that only to reply. The lawful basis is our legitimate interest in answering people who write to us. We do not run a mailing list from those messages.</p>
 <p>The site is hosted on Cloudflare Pages. Delivering a web page involves connection data such as your IP address. That processing is done by the host so the site can be shown. Cloudflare’s own privacy notice describes their logs: <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer">cloudflare.com/privacypolicy</a>.</p>
-<p>We do not ask for an account, we do not run a contact form with a database behind it, and we do not use the site to profile you.</p>
+<p>We do not ask for an account, and we do not use the site to profile you. The contact page is an email address, not a form.</p>
 <h2>Cheat sheet emails</h2>
-<p>If you ask for the free printable cheat sheet, we collect only the email address you type in, plus the page you signed up on and the time. We use it to email you the link to the PDF and, occasionally, news about this site. The lawful basis is your consent, which you can withdraw at any time: reply “unsubscribe” to any of our emails, or email <a href="mailto:hello@heatpress-settings.co.uk">hello@heatpress-settings.co.uk</a>, and we will delete your address.</p>
-<p>The emails are sent through Resend (resend.com), which processes your address on our behalf in order to deliver them. The sign-up record is kept as an email in our own inbox, not in a separate database. We keep it until you unsubscribe, and we do not sell or share the list.</p>
+<p>If you ask for the free printable cheat sheet, we collect the email address you type in. We use it to email you the link to the PDF and, occasionally, news about this site. The lawful basis is your consent, which you can withdraw at any time: reply “unsubscribe” to any of our emails, or email <a href="mailto:hello@heatpress-settings.co.uk">hello@heatpress-settings.co.uk</a>, and we will delete your address.</p>
+<p>Resend (resend.com) sends those emails and holds the sign-up list for us. The list stores your email address and the time the contact was added. We keep it until you unsubscribe, and we do not sell or share the list. The form also sends the page you were on, so we can reject posts that did not come from this site. That page is not added to the list.</p>
+<p>While that list is not connected, the same sign-up is kept as an email in our own inbox instead, including the address, the page and the time, so it is not lost.</p>
+<p>The form may ask Cloudflare Turnstile, a check from our host, to tell a person from an automated request. Turnstile processes technical information such as your IP address for that check. It does not receive the email address you type. It may use cookies or browser storage, and it is not used for advertising. See <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener noreferrer">Cloudflare’s privacy notice</a> and the <a href="https://www.cloudflare.com/turnstile-privacy-policy/" rel="noopener noreferrer">Turnstile privacy addendum</a>.</p>
 <h2>Cookies</h2>
-<p>This version of the site does not set its own cookies and does not load advertising scripts. It uses Cloudflare Web Analytics, a cookie-free visit counter provided by our host, which records page views, referrer, browser type and country without cookies and without building a profile of you. See cloudflare.com/privacypolicy. If that changes, this policy will be updated first, and any non-essential cookies will wait for a proper choice under the Privacy and Electronic Communications Regulations and UK GDPR.</p>
+<p>This site does not set its own cookies and does not load advertising scripts. It uses Cloudflare Web Analytics, a cookie-free visit counter provided by our host, which records page views, referrer, browser type and country without cookies and without building a profile of you. The cheat sheet form may also load Turnstile, described above, which may use cookies or browser storage for the bot check. If advertising cookies are added later, this policy will be updated first, and any non-essential cookies will wait for a proper choice under the Privacy and Electronic Communications Regulations and UK GDPR.</p>
 <h2>Advertising</h2>
 <p>You may see a marked box that says the space is reserved for a future advert. Nothing is loaded in that box. There is no AdSense code and no ads.txt file yet.</p>
 <p>The cotton page, the children’s clothing page and the pyjama guides each show a plain set and a patterned set, and those photos and the sentence beside them link to the same Amazon UK page for that range. Nothing is added to the address to track a commission.</p>
 <h2>How long we keep email</h2>
-<p>We keep correspondence for as long as we need it to handle your question and any follow-up, and then delete it. Hosting logs are kept on the host’s schedule, not ours.</p>
+<p>We keep correspondence for as long as we need it to handle your question and any follow-up, and then delete it. Cheat sheet addresses are kept until you unsubscribe, as described above. Hosting logs are kept on the host’s schedule, not ours.</p>
 <h2>Your rights</h2>
 <p>Under UK GDPR you can ask for a copy of the personal data we hold about you, ask us to correct it, ask us to delete it, ask us to restrict or stop certain uses, and ask for a portable copy where that right applies. You can also complain to the Information Commissioner’s Office at <a href="https://ico.org.uk/make-a-complaint/" rel="noopener noreferrer">ico.org.uk/make-a-complaint</a>. We would like the chance to put a problem right first, via the contact address above.</p>
 <h2>Children</h2>
